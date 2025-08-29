@@ -1,0 +1,17 @@
+C:\Users\fmsmorais\source\repos\projetos\DesafioDevPSF\DesafioDevPSF.Application\bin\Debug\net8.0\DesafioDevPSF.Application.deps.json
+C:\Users\fmsmorais\source\repos\projetos\DesafioDevPSF\DesafioDevPSF.Application\bin\Debug\net8.0\DesafioDevPSF.Application.dll
+C:\Users\fmsmorais\source\repos\projetos\DesafioDevPSF\DesafioDevPSF.Application\bin\Debug\net8.0\DesafioDevPSF.Application.pdb
+C:\Users\fmsmorais\source\repos\projetos\DesafioDevPSF\DesafioDevPSF.Application\bin\Debug\net8.0\DesafioDevPSF.Domain.dll
+C:\Users\fmsmorais\source\repos\projetos\DesafioDevPSF\DesafioDevPSF.Application\bin\Debug\net8.0\DesafioDevPSF.Infraestrutura.dll
+C:\Users\fmsmorais\source\repos\projetos\DesafioDevPSF\DesafioDevPSF.Application\bin\Debug\net8.0\DesafioDevPSF.Infraestrutura.pdb
+C:\Users\fmsmorais\source\repos\projetos\DesafioDevPSF\DesafioDevPSF.Application\bin\Debug\net8.0\DesafioDevPSF.Domain.pdb
+C:\Users\fmsmorais\source\repos\projetos\DesafioDevPSF\DesafioDevPSF.Application\obj\Debug\net8.0\DesafioDevPSF.Application.csproj.AssemblyReference.cache
+C:\Users\fmsmorais\source\repos\projetos\DesafioDevPSF\DesafioDevPSF.Application\obj\Debug\net8.0\DesafioDevPSF.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fmsmorais\source\repos\projetos\DesafioDevPSF\DesafioDevPSF.Application\obj\Debug\net8.0\DesafioDevPSF.Application.AssemblyInfoInputs.cache
+C:\Users\fmsmorais\source\repos\projetos\DesafioDevPSF\DesafioDevPSF.Application\obj\Debug\net8.0\DesafioDevPSF.Application.AssemblyInfo.cs
+C:\Users\fmsmorais\source\repos\projetos\DesafioDevPSF\DesafioDevPSF.Application\obj\Debug\net8.0\DesafioDevPSF.Application.csproj.CoreCompileInputs.cache
+C:\Users\fmsmorais\source\repos\projetos\DesafioDevPSF\DesafioDevPSF.Application\obj\Debug\net8.0\DesafioD.4AE5FF12.Up2Date
+C:\Users\fmsmorais\source\repos\projetos\DesafioDevPSF\DesafioDevPSF.Application\obj\Debug\net8.0\DesafioDevPSF.Application.dll
+C:\Users\fmsmorais\source\repos\projetos\DesafioDevPSF\DesafioDevPSF.Application\obj\Debug\net8.0\refint\DesafioDevPSF.Application.dll
+C:\Users\fmsmorais\source\repos\projetos\DesafioDevPSF\DesafioDevPSF.Application\obj\Debug\net8.0\DesafioDevPSF.Application.pdb
+C:\Users\fmsmorais\source\repos\projetos\DesafioDevPSF\DesafioDevPSF.Application\obj\Debug\net8.0\ref\DesafioDevPSF.Application.dll

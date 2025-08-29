@@ -1,0 +1,6 @@
+@DesafioDevPSF.API_HostAddress = http://localhost:5020
+
+GET {{DesafioDevPSF.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

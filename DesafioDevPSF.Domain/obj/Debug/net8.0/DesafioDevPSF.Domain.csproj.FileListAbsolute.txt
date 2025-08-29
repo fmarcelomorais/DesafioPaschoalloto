@@ -1,0 +1,11 @@
+C:\Users\fmsmorais\source\repos\projetos\DesafioDevPSF\DesafioDevPSF.Domain\bin\Debug\net8.0\DesafioDevPSF.Domain.deps.json
+C:\Users\fmsmorais\source\repos\projetos\DesafioDevPSF\DesafioDevPSF.Domain\bin\Debug\net8.0\DesafioDevPSF.Domain.dll
+C:\Users\fmsmorais\source\repos\projetos\DesafioDevPSF\DesafioDevPSF.Domain\bin\Debug\net8.0\DesafioDevPSF.Domain.pdb
+C:\Users\fmsmorais\source\repos\projetos\DesafioDevPSF\DesafioDevPSF.Domain\obj\Debug\net8.0\DesafioDevPSF.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fmsmorais\source\repos\projetos\DesafioDevPSF\DesafioDevPSF.Domain\obj\Debug\net8.0\DesafioDevPSF.Domain.AssemblyInfoInputs.cache
+C:\Users\fmsmorais\source\repos\projetos\DesafioDevPSF\DesafioDevPSF.Domain\obj\Debug\net8.0\DesafioDevPSF.Domain.AssemblyInfo.cs
+C:\Users\fmsmorais\source\repos\projetos\DesafioDevPSF\DesafioDevPSF.Domain\obj\Debug\net8.0\DesafioDevPSF.Domain.csproj.CoreCompileInputs.cache
+C:\Users\fmsmorais\source\repos\projetos\DesafioDevPSF\DesafioDevPSF.Domain\obj\Debug\net8.0\DesafioDevPSF.Domain.dll
+C:\Users\fmsmorais\source\repos\projetos\DesafioDevPSF\DesafioDevPSF.Domain\obj\Debug\net8.0\refint\DesafioDevPSF.Domain.dll
+C:\Users\fmsmorais\source\repos\projetos\DesafioDevPSF\DesafioDevPSF.Domain\obj\Debug\net8.0\DesafioDevPSF.Domain.pdb
+C:\Users\fmsmorais\source\repos\projetos\DesafioDevPSF\DesafioDevPSF.Domain\obj\Debug\net8.0\ref\DesafioDevPSF.Domain.dll

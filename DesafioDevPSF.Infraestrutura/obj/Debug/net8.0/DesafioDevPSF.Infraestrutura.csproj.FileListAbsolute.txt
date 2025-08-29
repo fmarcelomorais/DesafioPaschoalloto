@@ -1,0 +1,15 @@
+C:\Users\fmsmorais\source\repos\projetos\DesafioDevPSF\DesafioDevPSF.Infraestrutura\bin\Debug\net8.0\DesafioDevPSF.Infraestrutura.deps.json
+C:\Users\fmsmorais\source\repos\projetos\DesafioDevPSF\DesafioDevPSF.Infraestrutura\bin\Debug\net8.0\DesafioDevPSF.Infraestrutura.dll
+C:\Users\fmsmorais\source\repos\projetos\DesafioDevPSF\DesafioDevPSF.Infraestrutura\bin\Debug\net8.0\DesafioDevPSF.Infraestrutura.pdb
+C:\Users\fmsmorais\source\repos\projetos\DesafioDevPSF\DesafioDevPSF.Infraestrutura\bin\Debug\net8.0\DesafioDevPSF.Domain.dll
+C:\Users\fmsmorais\source\repos\projetos\DesafioDevPSF\DesafioDevPSF.Infraestrutura\bin\Debug\net8.0\DesafioDevPSF.Domain.pdb
+C:\Users\fmsmorais\source\repos\projetos\DesafioDevPSF\DesafioDevPSF.Infraestrutura\obj\Debug\net8.0\DesafioDevPSF.Infraestrutura.csproj.AssemblyReference.cache
+C:\Users\fmsmorais\source\repos\projetos\DesafioDevPSF\DesafioDevPSF.Infraestrutura\obj\Debug\net8.0\DesafioDevPSF.Infraestrutura.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fmsmorais\source\repos\projetos\DesafioDevPSF\DesafioDevPSF.Infraestrutura\obj\Debug\net8.0\DesafioDevPSF.Infraestrutura.AssemblyInfoInputs.cache
+C:\Users\fmsmorais\source\repos\projetos\DesafioDevPSF\DesafioDevPSF.Infraestrutura\obj\Debug\net8.0\DesafioDevPSF.Infraestrutura.AssemblyInfo.cs
+C:\Users\fmsmorais\source\repos\projetos\DesafioDevPSF\DesafioDevPSF.Infraestrutura\obj\Debug\net8.0\DesafioDevPSF.Infraestrutura.csproj.CoreCompileInputs.cache
+C:\Users\fmsmorais\source\repos\projetos\DesafioDevPSF\DesafioDevPSF.Infraestrutura\obj\Debug\net8.0\DesafioD.3CA461CC.Up2Date
+C:\Users\fmsmorais\source\repos\projetos\DesafioDevPSF\DesafioDevPSF.Infraestrutura\obj\Debug\net8.0\DesafioDevPSF.Infraestrutura.dll
+C:\Users\fmsmorais\source\repos\projetos\DesafioDevPSF\DesafioDevPSF.Infraestrutura\obj\Debug\net8.0\refint\DesafioDevPSF.Infraestrutura.dll
+C:\Users\fmsmorais\source\repos\projetos\DesafioDevPSF\DesafioDevPSF.Infraestrutura\obj\Debug\net8.0\DesafioDevPSF.Infraestrutura.pdb
+C:\Users\fmsmorais\source\repos\projetos\DesafioDevPSF\DesafioDevPSF.Infraestrutura\obj\Debug\net8.0\ref\DesafioDevPSF.Infraestrutura.dll

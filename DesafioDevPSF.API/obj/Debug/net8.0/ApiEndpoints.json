@@ -1,0 +1,44 @@
+[
+  {
+    "ContainingType": "DesafioDevPSF.API.Controllers.TituloController",
+    "Method": "IncluiTitulo",
+    "RelativePath": "api/Titulo",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "divida",
+        "Type": "DesafioDevPSF.Application.DTOs.DividaDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DesafioDevPSF.API.Controllers.TituloController",
+    "Method": "ListaTitulos",
+    "RelativePath": "api/Titulo",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DesafioDevPSF.API.Controllers.TituloController",
+    "Method": "ListaTitulo",
+    "RelativePath": "api/Titulo/{numeroTitulo}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "numeroTitulo",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

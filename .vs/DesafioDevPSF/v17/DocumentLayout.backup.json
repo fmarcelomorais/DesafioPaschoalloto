@@ -1,0 +1,180 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\fmsmorais\\source\\repos\\projetos\\DesafioDevPSF\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{226E3C83-64A3-4D90-B92F-F914BAAAD467}|DesafioDevPSF.Domain\\DesafioDevPSF.Domain.csproj|c:\\users\\fmsmorais\\source\\repos\\projetos\\desafiodevpsf\\desafiodevpsf.domain\\models\\divida.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{226E3C83-64A3-4D90-B92F-F914BAAAD467}|DesafioDevPSF.Domain\\DesafioDevPSF.Domain.csproj|solutionrelative:desafiodevpsf.domain\\models\\divida.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{226E3C83-64A3-4D90-B92F-F914BAAAD467}|DesafioDevPSF.Domain\\DesafioDevPSF.Domain.csproj|c:\\users\\fmsmorais\\source\\repos\\projetos\\desafiodevpsf\\desafiodevpsf.domain\\models\\titulo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{226E3C83-64A3-4D90-B92F-F914BAAAD467}|DesafioDevPSF.Domain\\DesafioDevPSF.Domain.csproj|solutionrelative:desafiodevpsf.domain\\models\\titulo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{226E3C83-64A3-4D90-B92F-F914BAAAD467}|DesafioDevPSF.Domain\\DesafioDevPSF.Domain.csproj|c:\\users\\fmsmorais\\source\\repos\\projetos\\desafiodevpsf\\desafiodevpsf.domain\\models\\parcela.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{226E3C83-64A3-4D90-B92F-F914BAAAD467}|DesafioDevPSF.Domain\\DesafioDevPSF.Domain.csproj|solutionrelative:desafiodevpsf.domain\\models\\parcela.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B597199-3790-4C18-B1CF-50D2E87B7756}|DesafioDevPSF.API\\DesafioDevPSF.API.csproj|c:\\users\\fmsmorais\\source\\repos\\projetos\\desafiodevpsf\\desafiodevpsf.api\\controllers\\titulocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B597199-3790-4C18-B1CF-50D2E87B7756}|DesafioDevPSF.API\\DesafioDevPSF.API.csproj|solutionrelative:desafiodevpsf.api\\controllers\\titulocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19C9A772-108B-4E0A-875F-0A22889EFF2B}|DesafioDevPSF.Application\\DesafioDevPSF.Application.csproj|c:\\users\\fmsmorais\\source\\repos\\projetos\\desafiodevpsf\\desafiodevpsf.application\\mapper\\mapperservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19C9A772-108B-4E0A-875F-0A22889EFF2B}|DesafioDevPSF.Application\\DesafioDevPSF.Application.csproj|solutionrelative:desafiodevpsf.application\\mapper\\mapperservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19C9A772-108B-4E0A-875F-0A22889EFF2B}|DesafioDevPSF.Application\\DesafioDevPSF.Application.csproj|c:\\users\\fmsmorais\\source\\repos\\projetos\\desafiodevpsf\\desafiodevpsf.application\\services\\dividaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19C9A772-108B-4E0A-875F-0A22889EFF2B}|DesafioDevPSF.Application\\DesafioDevPSF.Application.csproj|solutionrelative:desafiodevpsf.application\\services\\dividaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19C9A772-108B-4E0A-875F-0A22889EFF2B}|DesafioDevPSF.Application\\DesafioDevPSF.Application.csproj|c:\\users\\fmsmorais\\source\\repos\\projetos\\desafiodevpsf\\desafiodevpsf.application\\dtos\\dividadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19C9A772-108B-4E0A-875F-0A22889EFF2B}|DesafioDevPSF.Application\\DesafioDevPSF.Application.csproj|solutionrelative:desafiodevpsf.application\\dtos\\dividadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B597199-3790-4C18-B1CF-50D2E87B7756}|DesafioDevPSF.API\\DesafioDevPSF.API.csproj|c:\\users\\fmsmorais\\source\\repos\\projetos\\desafiodevpsf\\desafiodevpsf.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B597199-3790-4C18-B1CF-50D2E87B7756}|DesafioDevPSF.API\\DesafioDevPSF.API.csproj|solutionrelative:desafiodevpsf.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19C9A772-108B-4E0A-875F-0A22889EFF2B}|DesafioDevPSF.Application\\DesafioDevPSF.Application.csproj|c:\\users\\fmsmorais\\source\\repos\\projetos\\desafiodevpsf\\desafiodevpsf.application\\interfaces\\idividaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19C9A772-108B-4E0A-875F-0A22889EFF2B}|DesafioDevPSF.Application\\DesafioDevPSF.Application.csproj|solutionrelative:desafiodevpsf.application\\interfaces\\idividaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 159,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1613416671:0:{71f361cc-493f-47c0-923f-f2570b6f8618}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:254354193:0:{71f361cc-493f-47c0-923f-f2570b6f8618}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\fmsmorais\\source\\repos\\projetos\\DesafioDevPSF\\DesafioDevPSF.API\\Program.cs",
+              "RelativeDocumentMoniker": "DesafioDevPSF.API\\Program.cs",
+              "ToolTip": "C:\\Users\\fmsmorais\\source\\repos\\projetos\\DesafioDevPSF\\DesafioDevPSF.API\\Program.cs",
+              "RelativeToolTip": "DesafioDevPSF.API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T00:03:19.518Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IDividaService.cs",
+              "DocumentMoniker": "C:\\Users\\fmsmorais\\source\\repos\\projetos\\DesafioDevPSF\\DesafioDevPSF.Application\\Interfaces\\IDividaService.cs",
+              "RelativeDocumentMoniker": "DesafioDevPSF.Application\\Interfaces\\IDividaService.cs",
+              "ToolTip": "C:\\Users\\fmsmorais\\source\\repos\\projetos\\DesafioDevPSF\\DesafioDevPSF.Application\\Interfaces\\IDividaService.cs",
+              "RelativeToolTip": "DesafioDevPSF.Application\\Interfaces\\IDividaService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T11:57:08.368Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DividaService.cs",
+              "DocumentMoniker": "C:\\Users\\fmsmorais\\source\\repos\\projetos\\DesafioDevPSF\\DesafioDevPSF.Application\\Services\\DividaService.cs",
+              "RelativeDocumentMoniker": "DesafioDevPSF.Application\\Services\\DividaService.cs",
+              "ToolTip": "C:\\Users\\fmsmorais\\source\\repos\\projetos\\DesafioDevPSF\\DesafioDevPSF.Application\\Services\\DividaService.cs",
+              "RelativeToolTip": "DesafioDevPSF.Application\\Services\\DividaService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T11:30:17.92Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MapperService.cs",
+              "DocumentMoniker": "C:\\Users\\fmsmorais\\source\\repos\\projetos\\DesafioDevPSF\\DesafioDevPSF.Application\\Mapper\\MapperService.cs",
+              "RelativeDocumentMoniker": "DesafioDevPSF.Application\\Mapper\\MapperService.cs",
+              "ToolTip": "C:\\Users\\fmsmorais\\source\\repos\\projetos\\DesafioDevPSF\\DesafioDevPSF.Application\\Mapper\\MapperService.cs",
+              "RelativeToolTip": "DesafioDevPSF.Application\\Mapper\\MapperService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAASwBAAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T02:31:44.073Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Parcela.cs",
+              "DocumentMoniker": "C:\\Users\\fmsmorais\\source\\repos\\projetos\\DesafioDevPSF\\DesafioDevPSF.Domain\\Models\\Parcela.cs",
+              "RelativeDocumentMoniker": "DesafioDevPSF.Domain\\Models\\Parcela.cs",
+              "ToolTip": "C:\\Users\\fmsmorais\\source\\repos\\projetos\\DesafioDevPSF\\DesafioDevPSF.Domain\\Models\\Parcela.cs",
+              "RelativeToolTip": "DesafioDevPSF.Domain\\Models\\Parcela.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T02:20:30.73Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Divida.cs",
+              "DocumentMoniker": "C:\\Users\\fmsmorais\\source\\repos\\projetos\\DesafioDevPSF\\DesafioDevPSF.Domain\\Models\\Divida.cs",
+              "RelativeDocumentMoniker": "DesafioDevPSF.Domain\\Models\\Divida.cs",
+              "ToolTip": "C:\\Users\\fmsmorais\\source\\repos\\projetos\\DesafioDevPSF\\DesafioDevPSF.Domain\\Models\\Divida.cs",
+              "RelativeToolTip": "DesafioDevPSF.Domain\\Models\\Divida.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T02:12:30.948Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Titulo.cs",
+              "DocumentMoniker": "C:\\Users\\fmsmorais\\source\\repos\\projetos\\DesafioDevPSF\\DesafioDevPSF.Domain\\Models\\Titulo.cs",
+              "RelativeDocumentMoniker": "DesafioDevPSF.Domain\\Models\\Titulo.cs",
+              "ToolTip": "C:\\Users\\fmsmorais\\source\\repos\\projetos\\DesafioDevPSF\\DesafioDevPSF.Domain\\Models\\Titulo.cs",
+              "RelativeToolTip": "DesafioDevPSF.Domain\\Models\\Titulo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T02:39:21.954Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DividaDto.cs",
+              "DocumentMoniker": "C:\\Users\\fmsmorais\\source\\repos\\projetos\\DesafioDevPSF\\DesafioDevPSF.Application\\DTOs\\DividaDto.cs",
+              "RelativeDocumentMoniker": "DesafioDevPSF.Application\\DTOs\\DividaDto.cs",
+              "ToolTip": "C:\\Users\\fmsmorais\\source\\repos\\projetos\\DesafioDevPSF\\DesafioDevPSF.Application\\DTOs\\DividaDto.cs",
+              "RelativeToolTip": "DesafioDevPSF.Application\\DTOs\\DividaDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAIAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T02:05:36.604Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TituloController.cs",
+              "DocumentMoniker": "C:\\Users\\fmsmorais\\source\\repos\\projetos\\DesafioDevPSF\\DesafioDevPSF.API\\Controllers\\TituloController.cs",
+              "RelativeDocumentMoniker": "DesafioDevPSF.API\\Controllers\\TituloController.cs",
+              "ToolTip": "C:\\Users\\fmsmorais\\source\\repos\\projetos\\DesafioDevPSF\\DesafioDevPSF.API\\Controllers\\TituloController.cs",
+              "RelativeToolTip": "DesafioDevPSF.API\\Controllers\\TituloController.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwC4AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T01:35:48.542Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
